@@ -1,0 +1,4 @@
+profile,method,mean_payload_bytes,mean_dqt_bytes,mean_dht_bytes,mean_structural_bytes,mean_container_bytes,mean_file_bytes
+default,JPEG Q15,700.1481481,138,432,33,22,1325.148148
+optimized,JPEG Q15,593.3531746,138,115.4232804,33,22,901.776455
+learned,baseline,766.146164,,,,135,901.146164

@@ -1,0 +1,11 @@
+comparison,model,learned_bpp,overlap,delta_psnr,delta_ssim
+file_default,baseline,0.782244934,False,N/A,N/A
+file_default,rate_low,0.9499042383,True,2.531620851,0.1344840109
+payload_default,baseline,0.665057434,True,-3.343977668,0.0156269804
+payload_default,rate_low,0.8327167383,True,-2.651219392,0.01500599921
+file_optimized,baseline,0.782244934,True,-2.79700844,0.02724915472
+file_optimized,rate_low,0.9499042383,True,-2.091601444,0.02590866516
+payload_optimized,baseline,0.665057434,True,-4.07327165,0.0004562588565
+payload_optimized,rate_low,0.8327167383,True,-3.068347446,0.006753971339
+shared_tables_and_checkpoint,baseline,0.8526223086,True,-4.510570174,-0.008063338725
+shared_tables_and_checkpoint,rate_low,1.020281613,True,-3.448342307,-0.0003920096174

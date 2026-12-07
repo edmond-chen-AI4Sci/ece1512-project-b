@@ -1,0 +1,116 @@
+{
+  "bootstrap_seed": 4409,
+  "bootstrap_draws": 5000,
+  "restoration_checkpoint": "restoration/best.pt",
+  "learned_checkpoints": {
+    "baseline": {
+      "checkpoint": "compression/baseline/best.pt",
+      "epoch": 5,
+      "checkpoint_bytes": 122585,
+      "validation": {
+        "mse": 0.0016472247070870318,
+        "psnr": 28.828045278775054,
+        "ssim": 0.8882217053567313,
+        "estimated_bpp": 1.0516043985839438,
+        "loss": 0.012163268692926471
+      },
+      "training": {
+        "epochs": 5,
+        "lr": 0.0002,
+        "temperature_start": 0.020399093627929688,
+        "temperature_end": 0.0040798187255859375,
+        "rate_weight": 0.01
+      }
+    },
+    "no_rate": {
+      "checkpoint": "compression/no_rate/best.pt",
+      "epoch": 5,
+      "checkpoint_bytes": 122585,
+      "validation": {
+        "mse": 0.0008866306668280098,
+        "psnr": 31.725510280141336,
+        "ssim": 0.9246584333250204,
+        "estimated_bpp": 1.5,
+        "loss": 0.0008866306668280098
+      },
+      "training": {
+        "epochs": 5,
+        "lr": 0.0002,
+        "temperature_start": 0.020399093627929688,
+        "temperature_end": 0.0040798187255859375,
+        "rate_weight": 0.0
+      }
+    },
+    "fully_soft": {
+      "checkpoint": "compression/fully_soft/best.pt",
+      "epoch": 5,
+      "checkpoint_bytes": 122585,
+      "validation": {
+        "mse": 0.0017663678091554716,
+        "psnr": 28.393489549896458,
+        "ssim": 0.8845772801498497,
+        "estimated_bpp": 1.0329248905181885,
+        "loss": 0.012095616714337357
+      },
+      "training": {
+        "epochs": 5,
+        "lr": 0.0002,
+        "temperature_start": 0.020399093627929688,
+        "temperature_end": 0.0040798187255859375,
+        "rate_weight": 0.01
+      }
+    },
+    "rate_low": {
+      "checkpoint": "compression/rate_low/best.pt",
+      "epoch": 5,
+      "checkpoint_bytes": 122585,
+      "validation": {
+        "mse": 0.0010761810989412285,
+        "psnr": 30.663261481090984,
+        "ssim": 0.9116463357770287,
+        "estimated_bpp": 1.1991608704990142,
+        "loss": 0.004074083275188764
+      },
+      "training": {
+        "epochs": 5,
+        "lr": 0.0002,
+        "temperature_start": 0.020399093627929688,
+        "temperature_end": 0.0040798187255859375,
+        "rate_weight": 0.0025
+      }
+    },
+    "rate_high": {
+      "checkpoint": "compression/rate_high/best.pt",
+      "epoch": 5,
+      "checkpoint_bytes": 122585,
+      "validation": {
+        "mse": 0.002913695084636743,
+        "psnr": 26.04381755791884,
+        "ssim": 0.8461228108235266,
+        "estimated_bpp": 0.9295861515323672,
+        "loss": 0.040097141145931436
+      },
+      "training": {
+        "epochs": 5,
+        "lr": 0.0002,
+        "temperature_start": 0.020399093627929688,
+        "temperature_end": 0.0040798187255859375,
+        "rate_weight": 0.04
+      }
+    }
+  },
+  "learned_figure_samples": [
+    [
+      "E00001",
+      10
+    ],
+    [
+      "E00002",
+      5
+    ],
+    [
+      "E00003",
+      1
+    ]
+  ]
+}

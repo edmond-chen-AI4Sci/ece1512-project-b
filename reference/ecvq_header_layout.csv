@@ -1,0 +1,2 @@
+magic_bytes,length_field_bytes,json_bytes,model_id_hex_bytes,other_json_bytes,total_header_bytes,index_bits
+4,4,127,64,63,135,6

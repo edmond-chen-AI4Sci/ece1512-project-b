@@ -1,0 +1,60 @@
+{
+  "torch": "2.9.1+cu126",
+  "cuda": "12.6",
+  "device": "cuda",
+  "cpu_threads": 6,
+  "preset": "full",
+  "seed": 1512,
+  "epochs": 5,
+  "patch_size": 96,
+  "batch_size": 12,
+  "warmup_epochs": 2,
+  "base_model": {
+    "width": 24,
+    "latent_dim": 8,
+    "levels": 1,
+    "codebook_size": 64,
+    "straight_through": true
+  },
+  "variants": {
+    "baseline": {
+      "rate_weight": 0.01,
+      "straight_through": true
+    },
+    "no_rate": {
+      "rate_weight": 0.0,
+      "straight_through": true
+    },
+    "fully_soft": {
+      "rate_weight": 0.01,
+      "straight_through": false
+    },
+    "rate_low": {
+      "rate_weight": 0.0025,
+      "straight_through": true
+    },
+    "rate_high": {
+      "rate_weight": 0.04,
+      "straight_through": true
+    }
+  },
+  "jpeg_qualities": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40,
+    55,
+    70,
+    85,
+    95
+  ],
+  "jpeg_subsampling": "4:4:4",
+  "jpeg_optimize": false,
+  "codec": "ECV1, fixed-width nearest indices then zlib",
+  "checkpoint_rule": "minimum hard validation RGB MSE + variant lambda * estimated bpp",
+  "rate_plot": "complete files incl. header, excludes shared decoder checkpoint"
+}

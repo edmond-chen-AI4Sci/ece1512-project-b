@@ -1,0 +1,33 @@
+{
+  "pillow": "11.3.0",
+  "jpeg_abi": "8.0",
+  "libjpeg_turbo": "3.1.1",
+  "subset_images": 1512,
+  "quality_factors": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40,
+    55,
+    70,
+    85,
+    95
+  ],
+  "profiles": [
+    "default",
+    "optimized"
+  ],
+  "rgb_mode": true,
+  "subsampling": "4:4:4",
+  "progressive": false,
+  "restart_markers": false,
+  "default_length_matches": 18144,
+  "decoded_pixel_matches": 18144,
+  "max_default_psnr_difference_db": 7.1645014401156e-06,
+  "saved_examples_byte_identical": 3,
+  "byte_accounting_checks": 36288
+}
